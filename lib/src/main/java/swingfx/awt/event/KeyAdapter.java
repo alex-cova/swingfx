@@ -1,0 +1,10 @@
+package swingfx.awt.event;
+
+/**
+ * An abstract adapter class for receiving keyboard events.
+ */
+public abstract class KeyAdapter implements KeyListener {
+    @Override public void keyTyped(KeyEvent e) {}
+    @Override public void keyPressed(KeyEvent e) {}
+    @Override public void keyReleased(KeyEvent e) {}
+}
